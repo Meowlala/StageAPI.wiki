@@ -1,8 +1,8 @@
-#StageAPI
+# StageAPI
 
 This is the global variable that allows you to execute StageAPI functions.
 
-##Functions
+## Functions
 
 ### getStageConfig
 ###### `StageObject StageAPI.getStageConfig(name, rooms, bossRooms, isMultiStage)`
