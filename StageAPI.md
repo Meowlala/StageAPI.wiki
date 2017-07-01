@@ -76,7 +76,7 @@ Gets the current backdrop sprite. May not work.
 All are optional. Changes grid entity spritesheets out for specified file name.
 
 ### AddOverlay
-###### `OverlayObject StageAPI.AddOverlay(anm2, velocity, offset, position)`
+###### [`OverlayObject`](OverlayObject) `StageAPI.AddOverlay(anm2, velocity, offset, position)`
 All but `anm2` are optional. Returns an OverlayObject that can be used to render overlays, and moves / renders based on velocity, offset, and position.
 
 ### GetStagesCount
