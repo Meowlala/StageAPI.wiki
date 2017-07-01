@@ -16,3 +16,10 @@ When creating a mod that uses StageAPI, you'll need to remember a few things. Fi
         __stageAPIInit = {}
     end __stageAPIInit[#__stageAPIInit + 1] = START_FUNC
     end
+
+With that, your function `fnName` will be called when StageAPI initializes. Inside that function you will define your floors and all of their attributes, starting with getting your stage object like so:
+
+`StageObject StageAPI.getStageConfig(stageName, rooms, bossRooms, isMultiStage)`
+
+From there you can look at the StageAPI and StageObject docs to figure out the rest!
+
