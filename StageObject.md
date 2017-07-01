@@ -1,6 +1,6 @@
 # StageObject
 
-Object that contains all of the values and functions necessary to create a stage. Obtained through [StageAPI.GetStageConfig] (StageAPI#GetStageConfig)
+Object that contains all of the values and functions necessary to create a stage. Obtained through [`StageAPI.GetStageConfig`](StageAPI#GetStageConfig)
 
 ## Functions
 
