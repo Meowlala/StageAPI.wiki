@@ -4,6 +4,7 @@ StageAPI is a mod for The Binding of Isaac Afterbirth+ that enables mod develope
 Contained within this wiki is documentation of all the functions that you will be able to use to customize your floor, as well as some simple guides for getting started.
 
 When creating a mod that uses StageAPI, you'll need to remember a few things. Firstly, you should include code like this:
+    
     local function fnName()               -- This function will be called when the StageAPI loads
         -- do StageAPI things
     end
