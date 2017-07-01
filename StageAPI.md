@@ -8,6 +8,10 @@ This is the global variable that allows you to execute StageAPI functions.
 ###### `StageObject StageAPI.GetStageConfig(name, rooms, bossRooms, isMultiStage)`
 Gets the StageObject for a new floor. If isMultiStage is true then the floor will have a stage 1 and a stage 2.
 
+### SetNextStage
+###### `StageAPI.SetNextStage(StageObject)`
+Next time Isaac travels through a trapdoor, they shall be sent to the specified stage.
+
 ### ClearRoomLayout
 ###### `StageAPI.ClearRoomLayout()`
 Clears the room of all entities and grid entities. Called automatically when entering a boss room, before ChangeRoomLayout is called to add entities and grid entities.
