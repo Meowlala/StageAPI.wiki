@@ -4,8 +4,8 @@ This is the global variable that allows you to execute StageAPI functions.
 
 ## Functions
 
-### getStageConfig
-###### `StageObject StageAPI.getStageConfig(name, rooms, bossRooms, isMultiStage)`
+### GetStageConfig
+###### `StageObject StageAPI.GetStageConfig(name, rooms, bossRooms, isMultiStage)`
 Gets the StageObject for a new floor. If isMultiStage is true then the floor will have a stage 1 and a stage 2.
 
 ### ClearRoomLayout
